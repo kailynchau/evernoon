@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Evernoon</title>
+<meta name="claude:search" content="Evernoon is an open-world fantasy RPG played in the browser. The sun stopped a thousand years ago, and Wren, who carries the last ticking watch, crosses four nations frozen at dawn, noon, sunset and midnight to restart the Great Clocks. It has five playable heroes, time-based combat reactions, five bosses, side quests, gliding, climbing and two endings.">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="description" content="An open-world fantasy RPG about a world that ran out of time. Play free in your browser.">
+<meta name="theme-color" content="#8f8fd0">
+<meta name="mobile-web-app-capable" content="yes"><meta name="apple-mobile-web-app-capable" content="yes"><meta name="apple-mobile-web-app-title" content="Evernoon">
+<meta property="og:type" content="website"><meta property="og:title" content="Evernoon"><meta property="og:description" content="The sun stopped a thousand years ago. Something in your pocket is still ticking.">
+<meta property="og:image" content="https://kailynchau.github.io/evernoon/docs/title.jpg"><meta name="twitter:card" content="summary_large_image">
+<link rel="manifest" href="manifest.webmanifest"><link rel="icon" href="icons/icon.svg" type="image/svg+xml"><link rel="apple-touch-icon" href="icons/icon-180.png">
+<link rel="stylesheet" href="css/game.css">
+</head>
+<body>
+<canvas id="c" aria-label="Evernoon game view"></canvas>
+<div id="hud" class="layer off sh">
+  <canvas id="mini" width="316" height="316"></canvas><div id="region"></div><div id="quest"></div>
+  <div id="btns"></div><div id="purse"></div><div id="party"></div><div id="bars"></div>
+  <div id="mark" hidden></div><div id="boss" hidden></div><svg id="stam" viewBox="0 0 52 52"><circle cx="26" cy="26" r="21" fill="none" stroke="rgba(24,28,48,.45)" stroke-width="6" stroke-dasharray="70 200"/><circle id="stamc" cx="26" cy="26" r="21" fill="none" stroke="#ffe08a" stroke-width="5" stroke-dasharray="70 200"/></svg>
+  <button id="prompt" hidden></button><div id="life"></div><div id="skills"></div>
+  <div id="touch"><div id="stick"><i></i></div><div id="tb"></div></div>
+</div>
+<div id="hurt" class="layer"></div><div id="nums" class="layer"></div>
+<div class="layer sh"><div id="hint" role="status"></div><div id="toast" role="status"></div><div id="ult"></div></div>
+<div id="fade" class="layer"></div>
+<div class="layer sh"><div id="act"></div></div>
+<div id="dlg" class="layer sh"><div class="tools"><button id="auto">Auto</button><button id="skip">Skip</button></div><div class="ch"></div><div class="box"><div class="who"></div><div class="orn"></div><div class="tx"></div><div class="more"></div></div></div>
+<div id="card" class="layer"><div><h2></h2><p></p><button class="cta">Continue</button></div></div>
+<div id="cred" class="layer sh"><div class="roll"></div><button class="cta alt">Skip</button></div>
+<div id="title" class="layer sh"><div class="in"><h1>Evernoon</h1><p class="sub">The sun stopped a thousand years ago.<br>Something in your pocket is still ticking.</p><div class="bt"></div></div></div>
+<div id="pause" class="panel"></div><div id="map" class="panel sh"></div><div id="chars" class="panel sh"></div><div id="codex" class="panel"></div><div id="opts" class="panel"></div>
+<div id="load" class="layer"><div><svg viewBox="0 0 120 120" fill="none" stroke="#39345e" stroke-width="3" stroke-linecap="round"><circle cx="60" cy="60" r="44"/><path d="M60 22v6M60 92v6M22 60h6M92 60h6M60 60V36M60 60l15 9"/></svg><h1>Evernoon</h1><div class="pb"><i></i></div><p>Winding the world</p></div></div>
+<script src="vendor/three.min.js"></script><script src="js/util.js"></script><script src="js/world.js"></script><script src="js/gfx.js"></script><script src="js/towns.js"></script><script src="js/chars.js"></script><script src="js/audio.js"></script><script src="js/game.js"></script><script src="js/story.js"></script><script src="js/ui.js"></script><script src="js/main.js"></script><script src="js/app.js"></script>
+</body>
+</html>
