@@ -59,5 +59,4 @@ addEventListener('pointerdown', e => { if (e.pointerType === 'touch') document.b
   for (const [t, a] of [['Jump', 'Space'], ['Dash', 'dash'], ['Eat', 'KeyZ'], ['Attack', 'atk']]) { const b = el('button', '', t); b.addEventListener('pointerdown', e => { e.stopPropagation(); Input.press.add(a); if (a === 'atk') Input.k.atkHold = true; }); const u = () => { if (a === 'atk') Input.k.atkHold = false; }; b.addEventListener('pointerup', u); b.addEventListener('pointerleave', u); $('#tb').append(b); }
 })();
 addEventListener('beforeunload', () => { if (Game.playing && !Story.busy) saveGame(); });
-try { const h = window.claude && window.claude.hot; if (h && h.snapshot) h.snapshot(() => { if (Game.playing && !Story.busy) saveGame(); return { saved: 1 }; }); } catch (e) { }
 boot();
